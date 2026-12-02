@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:05+00:00",
+ "updated": "2026-12-02T05:21+00:00",
  "max": 10000,
  "maxMiles": 130000,
  "groups": [
@@ -23,6 +23,26 @@
      "url": "https://www.copart.com/lot/73804036",
      "img": "foto-73804036.jpg",
      "fits": true
+    },
+    {
+     "year": 2023,
+     "title": "Kia Forte Lxs",
+     "lot": "62042166",
+     "miles": 43074,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Rear End",
+     "keys": true,
+     "yard": "TX - HOUSTON",
+     "auctionIn": "Em breve",
+     "bid": 0.0,
+     "bin": null,
+     "retail": 13876.0,
+     "url": "https://www.copart.com/lot/62042166",
+     "img": "foto-62042166.jpg",
+     "crash": "Batida média",
+     "note": "Batida no canto traseiro direito: para-choque, lanterna e lateral traseira. Airbags não estouraram, anda (Run and Drive). Confira as fotos.",
+     "fits": false
     }
    ]
   },
@@ -94,6 +114,26 @@
      "url": "https://www.copart.com/lot/56116526",
      "img": "foto-56116526.jpg",
      "note": "Dano por vandalismo (não é batida). Valor de varejo estimado $47 mil: o lance deve passar de $10 mil.",
+     "fits": false
+    },
+    {
+     "year": 2022,
+     "title": "Chevrolet Camaro Ls",
+     "lot": "71844636",
+     "miles": 42472,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Side",
+     "keys": true,
+     "yard": "TX - DALLAS SOUTH",
+     "auctionIn": "Em breve",
+     "bid": 0.0,
+     "bin": null,
+     "retail": 24448.0,
+     "url": "https://www.copart.com/lot/71844636",
+     "img": "foto-71844636.jpg",
+     "crash": "Batida leve",
+     "note": "Batida leve na lateral do passageiro: arranhões e amassados na porta. Airbags não estouraram, anda (Run and Drive).",
      "fits": false
     }
    ]

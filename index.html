@@ -39,6 +39,7 @@ h2 a{font:600 14px Barlow,sans-serif;color:var(--mut);margin-left:auto}
 .price{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
 .price b{display:block;font:700 30px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
 .price span{font-size:12px;color:var(--mut)}
+.crash{position:absolute;top:14px;left:14px;z-index:1;background:#dc2626;color:#fff;font-weight:600;font-size:12px;padding:3px 8px;border-radius:6px}
 .fit{position:absolute;top:14px;right:14px;background:var(--acc);color:#111;font-weight:600;font-size:12px;padding:3px 8px;border-radius:6px}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin:0;font-size:14px}
 dt{color:var(--mut)}dd{margin:0}
@@ -64,7 +65,7 @@ dt{color:var(--mut)}dd{margin:0}
 <main class="band"><div class="wrap">
 <div class="tabs" role="tablist"><button class="tab" role="tab" id="t-copart" aria-selected="true">Copart</button><button class="tab" role="tab" id="t-manheim" aria-selected="false">Manheim</button></div>
 <section id="p-copart">
-<div class="meta"><strong>Copart FL + TX: clean title, com chave, sem batida, 2020+, até 130 mil milhas e $10 mil</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
+<div class="meta"><strong>Copart FL + TX (Flórida primeiro): clean title, com chave, 2020+, até 130 mil milhas e $10 mil. Sem batida, ou batida leve marcada em vermelho; airbag estourado e dano estrutural ficam fora</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
 <div id="out"><p class="empty">Carregando ofertas…</p></div>
 </section>
 <section id="p-manheim" hidden>
@@ -91,7 +92,7 @@ upd();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const usd=n=>n==null?'—':'$'+Math.round(n).toLocaleString('en-US');
 const card=r=>`<a class="lot" href="${esc(r.url)}" target="_blank" rel="noopener">
- ${r.fits?'<span class="fit">Buy It Now ≤ $10k</span>':''}
+ ${r.fits?'<span class="fit">Buy It Now ≤ $10k</span>':''}${r.crash?`<span class="crash">${esc(r.crash)}</span>`:''}
  ${r.img?`<img class="ph" src="${esc(r.img)}" alt="Foto do lote ${esc(r.lot)}" loading="lazy">`:''}
  <h3>${esc(r.year)} ${esc(r.title)}</h3>
  <div class="price"><div><b>${usd(r.bin)}</b><span>Buy It Now</span></div><div><b style="font-size:22px">${usd(r.bid)}</b><span>Lance atual</span></div></div>
