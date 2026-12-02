@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:21+00:00",
+ "updated": "2026-12-02T05:35+00:00",
  "max": 10000,
  "maxMiles": 130000,
  "groups": [
@@ -67,6 +67,26 @@
      "img": "foto-74473726.jpg",
      "note": "Veículo Wholesale com nota AutoGrade 4.0; dano só mecânico.",
      "fits": false
+    },
+    {
+     "year": 2027,
+     "title": "Chrysler Pacifica Select",
+     "lot": "78658316",
+     "miles": 3221,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - FL )",
+     "damage": "Side",
+     "keys": true,
+     "yard": "FL - WEST PALM BEACH",
+     "auctionIn": "0d 11h",
+     "bid": 25.0,
+     "bin": 24000.0,
+     "retail": null,
+     "url": "https://www.copart.com/lot/78658316",
+     "img": "foto-78658316.jpg",
+     "crash": "Batida média",
+     "note": "Ex-aluguel Enterprise, nota AutoGrade 3.5, só 3 mil milhas. Falta a porta de correr direita, amassado na lateral traseira e arranhões no para-choque; airbags não estouraram, anda. Atenção: título ainda ausente na Copart (Title Absent). Lance atual $25; o leilão termina hoje e deve passar de $10 mil.",
+     "fits": false
     }
    ]
   },
@@ -90,6 +110,26 @@
      "url": "https://www.copart.com/lot/74273466",
      "img": "foto-74273466.jpg",
      "note": "Dano por vandalismo (não é batida). Confira as 13 fotos no Copart.",
+     "fits": false
+    },
+    {
+     "year": 2020,
+     "title": "Ford Mustang",
+     "lot": "76085456",
+     "miles": 109665,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Front End",
+     "keys": true,
+     "yard": "TX - AUSTIN",
+     "auctionIn": "1d 12h",
+     "bid": 0.0,
+     "bin": 10500.0,
+     "retail": null,
+     "url": "https://www.copart.com/lot/76085456",
+     "img": "foto-76085456.jpg",
+     "crash": "Batida leve",
+     "note": "Batida leve na frente (para-choque e ponta do capô); airbags não estouraram, anda. Atenção: título ainda ausente na Copart (Title Absent).",
      "fits": false
     }
    ]
