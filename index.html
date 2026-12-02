@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Buscador AI — Copart Flórida</title>
+<title>Buscador AI — Copart Flórida e Texas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -51,7 +51,7 @@ dt{color:var(--mut)}dd{margin:0}
 </style></head><body>
 <header class="band top"><div class="wrap">
 <h1>Buscador AI</h1>
-<p class="sub">Copart, só os 14 pátios da Flórida. Digite a marca e o modelo e abra a busca já filtrada na Copart.</p>
+<p class="sub">Copart, pátios da Flórida (14) e do Texas (17). Digite a marca e o modelo e abra a busca já filtrada na Copart.</p>
 <form id="f">
  <div class="q"><label for="q">Marca e modelo</label><input id="q" placeholder="ex.: Toyota Camry" autocomplete="off"></div>
  <div><label for="y0">Ano a partir de</label><input id="y0" type="number" inputmode="numeric" value="2020" min="1990" max="2027"></div>
@@ -64,7 +64,7 @@ dt{color:var(--mut)}dd{margin:0}
 <main class="band"><div class="wrap">
 <div class="tabs" role="tablist"><button class="tab" role="tab" id="t-copart" aria-selected="true">Copart</button><button class="tab" role="tab" id="t-manheim" aria-selected="false">Manheim</button></div>
 <section id="p-copart">
-<div class="meta"><strong>Copart: clean title, com chave, 2020+, até 130 mil milhas e $10 mil</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
+<div class="meta"><strong>Copart FL + TX: clean title, com chave, sem batida, 2020+, até 130 mil milhas e $10 mil</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
 <div id="out"><p class="empty">Carregando ofertas…</p></div>
 </section>
 <section id="p-manheim" hidden>
@@ -75,9 +75,9 @@ dt{color:var(--mut)}dd{margin:0}
 </div></main>
 <script>
 {
-const YARDS=["CLEWISTON","FT. PIERCE","JACKSONVILLE NORTH","MIAMI CENTRAL","MIAMI NORTH","MIAMI SOUTH","OCALA","ORLANDO NORTH","ORLANDO SOUTH","PUNTA GORDA","TALLAHASSEE","TAMPA NORTH","TAMPA SOUTH","WEST PALM BEACH"];
+const YARDS=["CLEWISTON","FT. PIERCE","JACKSONVILLE NORTH","MIAMI CENTRAL","MIAMI NORTH","MIAMI SOUTH","OCALA","ORLANDO NORTH","ORLANDO SOUTH","PUNTA GORDA","TALLAHASSEE","TAMPA NORTH","TAMPA SOUTH","WEST PALM BEACH"].map(y=>"FL - "+y).concat(["ABILENE","AMARILLO","ANDREWS","AUSTIN","CORPUS CHRISTI","DALLAS","DALLAS SOUTH","EL PASO","FT. WORTH","HOUSTON","HOUSTON EAST","LONGVIEW","LUFKIN","MCALLEN","NORTH AUSTIN","SAN ANTONIO","WACO"].map(y=>"TX - "+y));
 const QUERIES={"Kia Forte":["kia forte"],"Mustang conversível":["ford mustang",1],"Chrysler Pacifica":["chrysler pacifica"],"Camaro":["chevrolet camaro"]};
-const link=(q,y0,t,conv)=>{const f={LOC:YARDS.map(y=>`yard_name:"FL - ${y}"`),TITL:t.split('').map(c=>"title_group_code:TITLEGROUP_"+c),YEAR:[`lot_year:[${y0||1990} TO 2027]`],ODM:["odometer_reading_received:[0 TO 130000]"]};
+const link=(q,y0,t,conv)=>{const f={LOC:YARDS.map(y=>`yard_name:"${y}"`),TITL:t.split('').map(c=>"title_group_code:TITLEGROUP_"+c),YEAR:[`lot_year:[${y0||1990} TO 2027]`],ODM:["odometer_reading_received:[0 TO 130000]"]};
  if(conv)f.BODY=['body_style:"CONVERTIBLE"'];
  const sc={query:["*"],filter:f,searchName:"",watchListOnly:false,freeFormSearch:false};
  return "https://www.copart.com/lotSearchResults?free=true&query="+encodeURIComponent(q||"")+"&searchCriteria="+encodeURIComponent(JSON.stringify(sc));};
@@ -98,14 +98,14 @@ const card=r=>`<a class="lot" href="${esc(r.url)}" target="_blank" rel="noopener
  <dl><dt>Milhas</dt><dd>${r.miles==null?'—':esc(r.miles.toLocaleString('en-US'))}${r.milesNote&&r.milesNote!=='ACTUAL'?' <span class="warn">('+esc(r.milesNote.toLowerCase())+')</span>':''}</dd>
  <dt>Dano</dt><dd>${esc(r.damage)}</dd>
  <dt>Chave</dt><dd>${r.keys?'Sim':'<span class="warn">Não</span>'}</dd>
- <dt>Pátio</dt><dd>${esc(r.yard.replace('FL - ',''))}</dd>
+ <dt>Pátio</dt><dd>${esc(r.yard)}</dd>
  <dt>Leilão</dt><dd>${esc(r.auctionIn||'—')}</dd>
  <dt>Lote</dt><dd>${esc(r.lot)}</dd></dl>${r.note?`<p class="nt">${esc(r.note)}</p>`:''}</a>`;
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  const dt=new Date(d.updated);$('upd').textContent='Atualizado '+dt.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
  $('out').innerHTML=d.groups.map(g=>{const q=QUERIES[g.name]||[g.name.toLowerCase()];
   return `<h2>${esc(g.name)} <small>${g.lots.length} ${g.lots.length===1?'oferta':'ofertas'}</small><a href="${esc(link(q[0],2020,'C',q[1]))}" target="_blank" rel="noopener">Ver todos na Copart →</a></h2>`+
-  (g.lots.length?`<div class="grid">${g.lots.map(card).join('')}</div>`:`<p class="empty">Nenhum ${esc(g.name)} clean, com chave, 2020+, até 130 mil milhas e $10 mil nos pátios da Flórida hoje.</p>`)}).join('');
+  (g.lots.length?`<div class="grid">${g.lots.map(card).join('')}</div>`:`<p class="empty">Nenhum ${esc(g.name)} clean, com chave, sem batida, 2020+, até 130 mil milhas e $10 mil nos pátios da Flórida e do Texas hoje.</p>`)}).join('');
 }).catch(()=>{$('out').innerHTML='<p class="empty">Não consegui carregar as ofertas agora. A busca acima continua funcionando.</p>'});
 
 const tabs=n=>{['copart','manheim'].forEach(k=>{$('p-'+k).hidden=k!==n;$('t-'+k).setAttribute('aria-selected',k===n)});};

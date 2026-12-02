@@ -1,15 +1,30 @@
 {
- "updated": "2026-12-02T04:59+00:00",
+ "updated": "2026-12-02T05:05+00:00",
  "max": 10000,
  "maxMiles": 130000,
  "groups": [
   {
    "name": "Kia Forte",
-   "lots": []
-  },
-  {
-   "name": "Mustang conversível",
-   "lots": []
+   "lots": [
+    {
+     "year": 2022,
+     "title": "Kia Forte Lxs",
+     "lot": "73804036",
+     "miles": 91916,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Normal Wear Damage",
+     "keys": true,
+     "yard": "TX - HOUSTON",
+     "auctionIn": "2d 12h",
+     "bid": 1700.0,
+     "bin": 7500.0,
+     "retail": null,
+     "url": "https://www.copart.com/lot/73804036",
+     "img": "foto-73804036.jpg",
+     "fits": true
+    }
+   ]
   },
   {
    "name": "Chrysler Pacifica",
@@ -24,37 +39,64 @@
      "damage": "Mechanical Damage",
      "keys": true,
      "yard": "FL - ORLANDO SOUTH",
-     "auctionIn": "6d 13h",
+     "auctionIn": "6d 11h",
      "bid": 0.0,
      "bin": null,
      "retail": null,
      "url": "https://www.copart.com/lot/74473726",
      "img": "foto-74473726.jpg",
-     "fits": false
-    },
-    {
-     "year": 2024,
-     "title": "Chrysler Pacifica Touring L",
-     "lot": "76563596",
-     "miles": 12085,
-     "milesNote": "ACTUAL",
-     "titleType": "Clean Title ( CT - IN )",
-     "damage": "Side Damage",
-     "keys": true,
-     "yard": "FL - ORLANDO SOUTH",
-     "auctionIn": "0d 13h",
-     "bid": 6500.0,
-     "bin": null,
-     "retail": null,
-     "url": "https://www.copart.com/lot/76563596",
-     "img": "foto-76563596.jpg",
+     "note": "Veículo Wholesale com nota AutoGrade 4.0; dano só mecânico.",
      "fits": false
     }
    ]
   },
   {
-   "name": "Camaro",
-   "lots": []
+   "name": "Mustang conversível",
+   "lots": [
+    {
+     "year": 2021,
+     "title": "Ford Mustang",
+     "lot": "74273466",
+     "miles": 69838,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Vandalism Damage",
+     "keys": true,
+     "yard": "TX - SAN ANTONIO",
+     "auctionIn": "1d 12h",
+     "bid": 0.0,
+     "bin": null,
+     "retail": 23109.0,
+     "url": "https://www.copart.com/lot/74273466",
+     "img": "foto-74273466.jpg",
+     "note": "Dano por vandalismo (não é batida). Confira as 13 fotos no Copart.",
+     "fits": false
+    }
+   ]
+  },
+  {
+   "name": "Chevrolet Camaro",
+   "lots": [
+    {
+     "year": 2022,
+     "title": "Chevrolet Camaro Ss",
+     "lot": "56116526",
+     "miles": 18279,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - TX )",
+     "damage": "Vandalism Damage",
+     "keys": true,
+     "yard": "TX - DALLAS SOUTH",
+     "auctionIn": "",
+     "bid": 175.0,
+     "bin": null,
+     "retail": 47000.0,
+     "url": "https://www.copart.com/lot/56116526",
+     "img": "foto-56116526.jpg",
+     "note": "Dano por vandalismo (não é batida). Valor de varejo estimado $47 mil: o lance deve passar de $10 mil.",
+     "fits": false
+    }
+   ]
   }
  ]
 }
