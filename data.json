@@ -1,0 +1,99 @@
+{
+ "updated": "2026-12-02T04:27+00:00",
+ "max": 10000,
+ "maxMiles": 130000,
+ "groups": [
+  {
+   "name": "Kia Forte",
+   "lots": []
+  },
+  {
+   "name": "Mustang conversível",
+   "lots": [
+    {
+     "year": 2022,
+     "title": "Ford Mustang",
+     "lot": "66214236",
+     "miles": 35652,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - PR )",
+     "damage": "Front End Damage",
+     "keys": false,
+     "yard": "FL - MIAMI CENTRAL",
+     "auctionIn": "Em breve",
+     "bid": null,
+     "bin": null,
+     "retail": 25456.0,
+     "url": "https://www.copart.com/lot/66214236",
+     "img": "foto-66214236.jpg",
+     "note": "Atenção: o carro fica fisicamente em Caguas, Porto Rico (sublot), apesar de listado em Miami Central.",
+     "fits": false
+    }
+   ]
+  },
+  {
+   "name": "Chrysler Pacifica",
+   "lots": [
+    {
+     "year": 2022,
+     "title": "Chrysler Pacifica Touring L",
+     "lot": "74473726",
+     "miles": 119666,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - FL )",
+     "damage": "Mechanical Damage",
+     "keys": true,
+     "yard": "FL - ORLANDO SOUTH",
+     "auctionIn": "6d 13h",
+     "bid": 0.0,
+     "bin": null,
+     "retail": null,
+     "url": "https://www.copart.com/lot/74473726",
+     "img": "foto-74473726.jpg",
+     "fits": false
+    },
+    {
+     "year": 2024,
+     "title": "Chrysler Pacifica Touring L",
+     "lot": "76563596",
+     "miles": 12085,
+     "milesNote": "ACTUAL",
+     "titleType": "Clean Title ( CT - IN )",
+     "damage": "Side Damage",
+     "keys": true,
+     "yard": "FL - ORLANDO SOUTH",
+     "auctionIn": "0d 13h",
+     "bid": 6500.0,
+     "bin": null,
+     "retail": null,
+     "url": "https://www.copart.com/lot/76563596",
+     "img": "foto-76563596.jpg",
+     "fits": false
+    }
+   ]
+  },
+  {
+   "name": "Camaro",
+   "lots": [
+    {
+     "year": 2020,
+     "title": "Chevrolet Camaro Ss",
+     "lot": "67868376",
+     "miles": 88601,
+     "milesNote": "NOT ACTUAL",
+     "titleType": "Clean Title ( CT - FL )",
+     "damage": "All Over Damage",
+     "keys": false,
+     "yard": "FL - ORLANDO SOUTH",
+     "auctionIn": "1d 11h",
+     "bid": 0.0,
+     "bin": 5500.0,
+     "retail": null,
+     "url": "https://www.copart.com/lot/67868376",
+     "img": "foto-67868376.jpg",
+     "fits": true
+    }
+   ]
+  }
+ ]
+}
