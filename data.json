@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:35+00:00",
+ "updated": "2026-12-02T19:25+00:00",
  "max": 10000,
  "maxMiles": 130000,
  "groups": [
@@ -16,8 +16,8 @@
      "damage": "Normal Wear Damage",
      "keys": true,
      "yard": "TX - HOUSTON",
-     "auctionIn": "2d 12h",
-     "bid": 1700.0,
+     "auctionIn": "1d 22h",
+     "bid": 0.0,
      "bin": 7500.0,
      "retail": null,
      "url": "https://www.copart.com/lot/73804036",
@@ -59,33 +59,13 @@
      "damage": "Mechanical Damage",
      "keys": true,
      "yard": "FL - ORLANDO SOUTH",
-     "auctionIn": "6d 11h",
+     "auctionIn": "5d 21h",
      "bid": 0.0,
      "bin": null,
      "retail": null,
      "url": "https://www.copart.com/lot/74473726",
      "img": "foto-74473726.jpg",
      "note": "Veículo Wholesale com nota AutoGrade 4.0; dano só mecânico.",
-     "fits": false
-    },
-    {
-     "year": 2027,
-     "title": "Chrysler Pacifica Select",
-     "lot": "78658316",
-     "miles": 3221,
-     "milesNote": "ACTUAL",
-     "titleType": "Clean Title ( CT - FL )",
-     "damage": "Side",
-     "keys": true,
-     "yard": "FL - WEST PALM BEACH",
-     "auctionIn": "0d 11h",
-     "bid": 25.0,
-     "bin": 24000.0,
-     "retail": null,
-     "url": "https://www.copart.com/lot/78658316",
-     "img": "foto-78658316.jpg",
-     "crash": "Batida média",
-     "note": "Ex-aluguel Enterprise, nota AutoGrade 3.5, só 3 mil milhas. Falta a porta de correr direita, amassado na lateral traseira e arranhões no para-choque; airbags não estouraram, anda. Atenção: título ainda ausente na Copart (Title Absent). Lance atual $25; o leilão termina hoje e deve passar de $10 mil.",
      "fits": false
     }
    ]
@@ -103,8 +83,8 @@
      "damage": "Vandalism Damage",
      "keys": true,
      "yard": "TX - SAN ANTONIO",
-     "auctionIn": "1d 12h",
-     "bid": 0.0,
+     "auctionIn": "0d 22h",
+     "bid": 1800.0,
      "bin": null,
      "retail": 23109.0,
      "url": "https://www.copart.com/lot/74273466",
@@ -122,15 +102,15 @@
      "damage": "Front End",
      "keys": true,
      "yard": "TX - AUSTIN",
-     "auctionIn": "1d 12h",
-     "bid": 0.0,
+     "auctionIn": "0d 22h",
+     "bid": 8500.0,
      "bin": 10500.0,
      "retail": null,
      "url": "https://www.copart.com/lot/76085456",
      "img": "foto-76085456.jpg",
      "crash": "Batida leve",
-     "note": "Batida leve na frente (para-choque e ponta do capô); airbags não estouraram, anda. Atenção: título ainda ausente na Copart (Title Absent).",
-     "fits": false
+     "note": "Batida leve na frente (para-choque e ponta do capô); airbags não estouraram, anda. Lance atual $8.500 e Buy It Now $10.500. Atenção: título ainda ausente na Copart (Title Absent).",
+     "fits": true
     }
    ]
   },
@@ -147,7 +127,7 @@
      "damage": "Vandalism Damage",
      "keys": true,
      "yard": "TX - DALLAS SOUTH",
-     "auctionIn": "",
+     "auctionIn": "Em breve",
      "bid": 175.0,
      "bin": null,
      "retail": 47000.0,
@@ -178,5 +158,6 @@
     }
    ]
   }
- ]
+ ],
+ "maxBin": 12000
 }

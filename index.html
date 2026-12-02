@@ -65,7 +65,7 @@ dt{color:var(--mut)}dd{margin:0}
 <main class="band"><div class="wrap">
 <div class="tabs" role="tablist"><button class="tab" role="tab" id="t-copart" aria-selected="true">Copart</button><button class="tab" role="tab" id="t-manheim" aria-selected="false">Manheim</button></div>
 <section id="p-copart">
-<div class="meta"><strong>Copart FL + TX (Flórida primeiro): clean title, com chave, 2020+, até 130 mil milhas e lance atual até $10 mil (Buy It Now pode ser maior). Sem batida, ou batida leve marcada em vermelho; airbag estourado e dano estrutural ficam fora</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
+<div class="meta"><strong>Copart FL + TX (Flórida primeiro): clean title, com chave, 2020+, até 130 mil milhas e lance atual até $10 mil ou Buy It Now até $12 mil. Sem batida, ou batida leve marcada em vermelho; airbag estourado e dano estrutural ficam fora</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
 <div id="out"><p class="empty">Carregando ofertas…</p></div>
 </section>
 <section id="p-manheim" hidden>
@@ -92,7 +92,7 @@ upd();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const usd=n=>n==null?'—':'$'+Math.round(n).toLocaleString('en-US');
 const card=r=>`<a class="lot" href="${esc(r.url)}" target="_blank" rel="noopener">
- ${r.fits?'<span class="fit">Buy It Now ≤ $10k</span>':''}${r.crash?`<span class="crash">${esc(r.crash)}</span>`:''}
+ ${r.fits?'<span class="fit">Buy It Now ≤ $12k</span>':''}${r.crash?`<span class="crash">${esc(r.crash)}</span>`:''}
  ${r.img?`<img class="ph" src="${esc(r.img)}" alt="Foto do lote ${esc(r.lot)}" loading="lazy">`:''}
  <h3>${esc(r.year)} ${esc(r.title)}</h3>
  <div class="price"><div><b>${usd(r.bin)}</b><span>Buy It Now</span></div><div><b style="font-size:22px">${usd(r.bid)}</b><span>Lance atual</span></div></div>
