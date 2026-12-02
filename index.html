@@ -64,12 +64,12 @@ dt{color:var(--mut)}dd{margin:0}
 <main class="band"><div class="wrap">
 <div class="tabs" role="tablist"><button class="tab" role="tab" id="t-copart" aria-selected="true">Copart</button><button class="tab" role="tab" id="t-manheim" aria-selected="false">Manheim</button></div>
 <section id="p-copart">
-<div class="meta"><strong>Ofertas do dia: clean title, 2020+, até 130 mil milhas e $10 mil</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
+<div class="meta"><strong>Copart: clean title, com chave, 2020+, até 130 mil milhas e $10 mil</strong><span id="upd" style="color:var(--mut);font-size:14px"></span></div>
 <div id="out"><p class="empty">Carregando ofertas…</p></div>
 </section>
 <section id="p-manheim" hidden>
-<div class="meta"><strong>Manheim: sem salvage, sem TRA, sem dano estrutural, 2020+, até 130 mil milhas e $10 mil</strong><span id="mupd" style="color:var(--mut);font-size:14px"></span></div>
-<p class="note" style="color:var(--mut);margin:0 0 8px">Clique no carro para abrir no Manheim (precisa estar logado). Conferi a ficha de cada um: nenhum tem aviso de salvage.</p>
+<div class="meta"><strong>Manheim: título presente, com chave, sem salvage, sem TRA, sem dano estrutural, 2020+, até 130 mil milhas e $10 mil</strong><span id="mupd" style="color:var(--mut);font-size:14px"></span></div>
+<p class="note" style="color:var(--mut);margin:0 0 8px">Clique no carro para abrir no Manheim (precisa estar logado). Conferi a ficha de cada um (Announcements, título e chave).</p>
 <div id="mout"><p class="empty">Carregando…</p></div>
 </section>
 </div></main>
@@ -105,7 +105,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  const dt=new Date(d.updated);$('upd').textContent='Atualizado '+dt.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
  $('out').innerHTML=d.groups.map(g=>{const q=QUERIES[g.name]||[g.name.toLowerCase()];
   return `<h2>${esc(g.name)} <small>${g.lots.length} ${g.lots.length===1?'oferta':'ofertas'}</small><a href="${esc(link(q[0],2020,'C',q[1]))}" target="_blank" rel="noopener">Ver todos na Copart →</a></h2>`+
-  (g.lots.length?`<div class="grid">${g.lots.map(card).join('')}</div>`:`<p class="empty">Nenhum ${esc(g.name)} clean, 2020+, até 130 mil milhas e $10 mil nos pátios da Flórida hoje.</p>`)}).join('');
+  (g.lots.length?`<div class="grid">${g.lots.map(card).join('')}</div>`:`<p class="empty">Nenhum ${esc(g.name)} clean, com chave, 2020+, até 130 mil milhas e $10 mil nos pátios da Flórida hoje.</p>`)}).join('');
 }).catch(()=>{$('out').innerHTML='<p class="empty">Não consegui carregar as ofertas agora. A busca acima continua funcionando.</p>'});
 
 const tabs=n=>{['copart','manheim'].forEach(k=>{$('p-'+k).hidden=k!==n;$('t-'+k).setAttribute('aria-selected',k===n)});};
@@ -113,9 +113,10 @@ $('t-copart').addEventListener('click',()=>{tabs('copart');history.replaceState(
 $('t-manheim').addEventListener('click',()=>{tabs('manheim');history.replaceState(null,'','#manheim')});
 if(location.hash==='#manheim')tabs('manheim');
 const mcard=r=>`<a class="lot" href="${esc(r.url)}" target="_blank" rel="noopener">${r.deal?'<span class="fit">Abaixo do MMR</span>':''}
+ ${r.img?`<img class="ph" src="${esc(r.img)}" alt="Foto ${esc(r.vin8)}" loading="lazy">`:''}
  <h3>${esc(r.year)} ${esc(r.title)}</h3>
  <div class="price"><div><b>${usd(r.price)}</b><span>${esc(r.priceLabel)}</span></div><div><b style="font-size:22px">${usd(r.mmr)}</b><span>MMR</span></div></div>
- <dl><dt>Milhas</dt><dd>${esc(r.miles.toLocaleString('en-US'))}</dd><dt>CR</dt><dd>${esc(r.cr)}</dd><dt>Título</dt><dd${/Presente/.test(r.titleStatus)?'':' class="warn"'}>${esc(r.titleStatus)}</dd><dt>Cor</dt><dd>${esc(r.color)}</dd><dt>VIN (final)</dt><dd>${esc(r.vin8)}</dd></dl>${r.note?`<p class="nt">${esc(r.note)}</p>`:''}</a>`;
+ <dl><dt>Milhas</dt><dd>${esc(r.miles.toLocaleString('en-US'))}</dd><dt>CR</dt><dd>${esc(r.cr)}</dd><dt>Título</dt><dd>${esc(r.titleStatus)}</dd><dt>Chave</dt><dd>${esc(r.keys)}</dd><dt>Cor</dt><dd>${esc(r.color)}</dd><dt>VIN (final)</dt><dd>${esc(r.vin8)}</dd></dl>${r.note?`<p class="nt">${esc(r.note)}</p>`:''}</a>`;
 fetch('manheim.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  $('mupd').textContent='Atualizado '+new Date(d.updated).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
  $('mout').innerHTML=d.groups.map(g=>`<h2>${esc(g.name)} <small>${g.lots.length} ${g.lots.length===1?'carro':'carros'}</small><a href="https://www.manheim.com/" target="_blank" rel="noopener">Abrir Manheim →</a></h2>`+(g.lots.length?`<div class="grid">${g.lots.map(mcard).join('')}</div>`:`<p class="empty">Nenhum ${esc(g.name)} dentro dos filtros hoje.</p>`)).join('');
