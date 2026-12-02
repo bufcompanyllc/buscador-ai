@@ -1,0 +1,325 @@
+{
+ "updated": "2026-12-02T04:40+00:00",
+ "filters": "Not Salvage, sem dano estrutural, 2020+, até 130 mil milhas, até $10 mil, raio de 250 mi de Hollywood FL",
+ "groups": [
+  {
+   "name": "Kia Forte",
+   "lots": [
+    {
+     "year": 2022,
+     "title": "Kia Forte FE",
+     "cr": "4.3",
+     "mmr": 13050,
+     "miles": 40732,
+     "color": "Branco",
+     "vin8": "NE497716",
+     "priceLabel": "Lance atual",
+     "price": 9000,
+     "deal": true
+    },
+    {
+     "year": 2020,
+     "title": "Kia Forte GT-Line",
+     "cr": "1.9",
+     "mmr": 5100,
+     "miles": 93670,
+     "color": "Laranja",
+     "vin8": "LE170030",
+     "priceLabel": "Lance (pista 98-0558)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2021,
+     "title": "Kia Forte GT",
+     "cr": "2.2",
+     "mmr": 5575,
+     "miles": 112704,
+     "color": "Azul",
+     "vin8": "ME334353",
+     "priceLabel": "Lance (pista 04-0051)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2023,
+     "title": "Kia Forte LXS",
+     "cr": "2.8",
+     "mmr": 6225,
+     "miles": 122783,
+     "color": "Vermelho",
+     "vin8": "PE625350",
+     "priceLabel": "Lance (pista 11-0180)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2021,
+     "title": "Kia Forte LXS",
+     "cr": "2.6",
+     "mmr": 6575,
+     "miles": 91323,
+     "color": "Preto",
+     "vin8": "ME382563",
+     "priceLabel": "Lance (pista 98-0556)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2021,
+     "title": "Kia Forte LXS",
+     "cr": "2.8",
+     "mmr": 6800,
+     "miles": 91782,
+     "color": "Preto",
+     "vin8": "ME345526",
+     "priceLabel": "Lance (pista 03-0069)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2023,
+     "title": "Kia Forte LXS",
+     "cr": "SD",
+     "mmr": 6375,
+     "miles": 127893,
+     "color": "Azul",
+     "vin8": "PE565463",
+     "priceLabel": "Lance atual",
+     "price": 6990,
+     "deal": false
+    },
+    {
+     "year": 2022,
+     "title": "Kia Forte GT",
+     "cr": "2.0",
+     "mmr": 7425,
+     "miles": 87543,
+     "color": "Cinza",
+     "vin8": "NE445602",
+     "priceLabel": "Lance (pista 98-0462)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2020,
+     "title": "Kia Forte LXS",
+     "cr": "3.7",
+     "mmr": 7450,
+     "miles": 96013,
+     "color": "Branco",
+     "vin8": "LE205771",
+     "priceLabel": "Lance (pista 15-0211)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2020,
+     "title": "Kia Forte EX",
+     "cr": "3.5",
+     "mmr": 7675,
+     "miles": 72567,
+     "color": "Cinza",
+     "vin8": "LE210127",
+     "priceLabel": "Lance (pista 11-0174)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2022,
+     "title": "Kia Forte LXS",
+     "cr": "SD",
+     "mmr": 6525,
+     "miles": 115039,
+     "color": "Branco",
+     "vin8": "NE452336",
+     "priceLabel": "Lance atual",
+     "price": 7790,
+     "deal": false
+    },
+    {
+     "year": 2020,
+     "title": "Kia Forte LXS",
+     "cr": "3.6",
+     "mmr": 8100,
+     "miles": 79815,
+     "color": "Cinza",
+     "vin8": "LE167566",
+     "priceLabel": "Lance (pista 11-0139)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2021,
+     "title": "Kia Forte LXS",
+     "cr": "4.4",
+     "mmr": 8750,
+     "miles": 81961,
+     "color": "Cinza",
+     "vin8": "ME378509",
+     "priceLabel": "Lance (pista 04-0027)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2024,
+     "title": "Kia Forte LXS",
+     "cr": "2.5",
+     "mmr": 9050,
+     "miles": 88128,
+     "color": "Branco",
+     "vin8": "RE744315",
+     "priceLabel": "Lance (pista 11-0275)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2020,
+     "title": "Kia Forte LXS",
+     "cr": "SD",
+     "mmr": 8175,
+     "miles": 65592,
+     "color": "Cinza",
+     "vin8": "LE167461",
+     "priceLabel": "Lance atual",
+     "price": 9500,
+     "deal": false
+    },
+    {
+     "year": 2023,
+     "title": "Kia Forte LXS",
+     "cr": "2.1",
+     "mmr": 9550,
+     "miles": 55262,
+     "color": "Branco",
+     "vin8": "PE660641",
+     "priceLabel": "Lance (pista 98-0273)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2024,
+     "title": "Kia Forte LXS",
+     "cr": "2.4",
+     "mmr": 9800,
+     "miles": 66666,
+     "color": "Branco",
+     "vin8": "RE758591",
+     "priceLabel": "Lance (pista 20-0208)",
+     "price": null,
+     "deal": false
+    }
+   ]
+  },
+  {
+   "name": "Chrysler Pacifica",
+   "lots": [
+    {
+     "year": 2020,
+     "title": "Chrysler Pacifica Touring",
+     "cr": "4.5",
+     "mmr": 6875,
+     "miles": 127833,
+     "color": "Cinza",
+     "vin8": "LR234007",
+     "priceLabel": "Lance atual",
+     "price": 6725,
+     "deal": true
+    },
+    {
+     "year": 2022,
+     "title": "Chrysler Pacifica Touring L",
+     "cr": "—",
+     "mmr": 10850,
+     "miles": 90694,
+     "color": "Cinza",
+     "vin8": "NR117047",
+     "priceLabel": "Buy Now",
+     "price": 9900,
+     "deal": true
+    },
+    {
+     "year": 2021,
+     "title": "Chrysler Pacifica Touring L",
+     "cr": "2.3",
+     "mmr": 7175,
+     "miles": 117146,
+     "color": "Cinza",
+     "vin8": "MR585321",
+     "priceLabel": "Lance (pista 11-0216)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2022,
+     "title": "Chrysler Pacifica Touring L",
+     "cr": "SD",
+     "mmr": 7200,
+     "miles": 126302,
+     "color": "Branco",
+     "vin8": "NR125899",
+     "priceLabel": "Lance atual",
+     "price": 8200,
+     "deal": false
+    },
+    {
+     "year": 2021,
+     "title": "Chrysler Pacifica Touring L",
+     "cr": "3.4",
+     "mmr": 7600,
+     "miles": 125464,
+     "color": "Cinza",
+     "vin8": "MR532825",
+     "priceLabel": "Buy Now",
+     "price": 8500,
+     "deal": false
+    },
+    {
+     "year": 2020,
+     "title": "Chrysler Pacifica Touring L Plus",
+     "cr": "4.0",
+     "mmr": 9625,
+     "miles": 106382,
+     "color": "Vermelho",
+     "vin8": "LR124566",
+     "priceLabel": "Lance (pista 15-0269)",
+     "price": null,
+     "deal": false
+    },
+    {
+     "year": 2022,
+     "title": "Chrysler Pacifica Touring",
+     "cr": "4.3",
+     "mmr": 9700,
+     "miles": 102236,
+     "color": "Cinza",
+     "vin8": "NR103169",
+     "priceLabel": "Lance (pista 14-0124)",
+     "price": null,
+     "deal": false
+    }
+   ]
+  },
+  {
+   "name": "Camaro",
+   "lots": [
+    {
+     "year": 2020,
+     "title": "Chevrolet Camaro 1LT Coupe",
+     "cr": "2.3",
+     "mmr": 9600,
+     "miles": 107554,
+     "color": "Azul",
+     "vin8": "L0111532",
+     "priceLabel": "Lance (pista 01-0141)",
+     "price": null,
+     "deal": false
+    }
+   ]
+  },
+  {
+   "name": "Mustang conversível",
+   "lots": []
+  }
+ ]
+}
