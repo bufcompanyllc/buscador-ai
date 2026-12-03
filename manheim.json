@@ -1,98 +1,98 @@
 {
- "updated": "2026-12-02T19:37+00:00",
- "groups": [
-  {
-   "name": "Kia Forte",
-   "lots": [
+  "updated": "2026-12-03T16:05+00:00",
+  "groups": [
     {
-     "vin": "3KPF24AD1LE167461",
-     "vin8": "LE167461",
-     "url": "https://search.manheim.com/results#/details/3KPF24AD1LE167461/OVE",
-     "img": "m-LE167461.jpg",
-     "year": 2020,
-     "title": "Kia Forte LXS",
-     "cr": "—",
-     "mmr": 8013,
-     "miles": 65592,
-     "color": "Cinza",
-     "priceLabel": "Lance atual",
-     "price": 9500,
-     "titleStatus": "Presente",
-     "keys": "Sim",
-     "note": "Green Light / Ride & Drive. FL - Miami. MMR entre $6.750 e $9.275: o lance já está acima do MMR.",
-     "deal": false,
-     "loc": "FL - Miami"
+      "name": "Kia Forte",
+      "lots": [
+        {
+          "vin": "3KPF24AD1LE167461",
+          "vin8": "LE167461",
+          "url": "https://search.manheim.com/results#/details/3KPF24AD1LE167461/OVE",
+          "img": "m-LE167461.jpg",
+          "year": 2020,
+          "title": "Kia Forte LXS",
+          "cr": "—",
+          "mmr": 8050,
+          "miles": 65592,
+          "color": "Cinza",
+          "priceLabel": "Lance atual",
+          "price": 9500,
+          "titleStatus": "Presente",
+          "keys": "Sim",
+          "note": "Green Light / Ride & Drive. Um dono, pneus novos. FL - Miami. MMR $6.775 a $9.325: o lance já está acima do MMR.",
+          "deal": false,
+          "loc": "FL - Miami"
+        },
+        {
+          "vin": "3KPF24AD5ME339833",
+          "vin8": "ME339833",
+          "url": "https://search.manheim.com/results#/details/3KPF24AD5ME339833/OVE",
+          "img": "m-ME339833.jpg",
+          "year": 2021,
+          "title": "Kia Forte FE",
+          "cr": "4.6",
+          "mmr": 9550,
+          "miles": 53655,
+          "color": "Branco",
+          "priceLabel": "Buy Now",
+          "price": 10500,
+          "titleStatus": "Presente",
+          "keys": "Sim",
+          "note": "Green Light / Ride & Drive, CR 4.6, 53 mil milhas. Buy Now $10.500 (MMR $8.625 a $10.450). FL - Longwood.",
+          "deal": false,
+          "loc": "FL - Longwood"
+        },
+        {
+          "vin": "3KPF24AD4RE744315",
+          "vin8": "RE744315",
+          "url": "https://search.manheim.com/results#/details/3KPF24AD4RE744315/Simulcast",
+          "img": "m-RE744315.jpg",
+          "year": 2024,
+          "title": "Kia Forte LXS",
+          "cr": "2.5",
+          "mmr": 9300,
+          "miles": 88128,
+          "color": "Branco",
+          "priceLabel": "Lance no Simulcast",
+          "price": null,
+          "titleStatus": "Presente",
+          "keys": "Sim",
+          "note": "Vendido AS IS. CR 2.5, sem dano estrutural nem airbag. Frente/paralama esquerdo aparecem pretos na foto (peças sem pintura, possível reparo): confira. MMR $8.050 a $10.550. Manheim Central Florida, leilão 11/135.",
+          "deal": false,
+          "loc": "FL - Manheim Central Florida"
+        },
+        {
+          "vin": "3KPF24AD7PE625350",
+          "vin8": "PE625350",
+          "url": "https://search.manheim.com/results#/details/3KPF24AD7PE625350/Simulcast",
+          "img": "m-PE625350.jpg",
+          "year": 2023,
+          "title": "Kia Forte LXS",
+          "cr": "2.8",
+          "mmr": 6225,
+          "miles": 122783,
+          "color": "Vermelho",
+          "priceLabel": "Lance no Simulcast",
+          "price": null,
+          "titleStatus": "Presente",
+          "keys": "Sim",
+          "note": "Garantia de 3 dias (3 DAY). CR 2.8, 122 mil milhas, sem dano estrutural nem airbag. MMR $5.575 a $6.900. Manheim Central Florida, leilão 11/77 em 12/09.",
+          "deal": false,
+          "loc": "FL - Manheim Central Florida"
+        }
+      ]
     },
     {
-     "vin": "3KPF24AD5ME339833",
-     "vin8": "ME339833",
-     "url": "https://search.manheim.com/results#/details/3KPF24AD5ME339833/OVE",
-     "img": "m-ME339833.jpg",
-     "year": 2021,
-     "title": "Kia Forte FE",
-     "cr": "4.6",
-     "mmr": 9488,
-     "miles": 53655,
-     "color": "Branco",
-     "priceLabel": "Buy Now",
-     "price": 10500,
-     "titleStatus": "Presente",
-     "keys": "Sim",
-     "note": "Green Light / Ride & Drive, CR 4.6, 53 mil milhas. Buy Now $10.500 (MMR $8.575 a $10.400). FL - Longwood.",
-     "deal": false,
-     "loc": "FL - Longwood"
+      "name": "Chrysler Pacifica",
+      "lots": []
     },
     {
-     "vin": "3KPF44AC8LE156586",
-     "vin8": "LE156586",
-     "url": "https://search.manheim.com/results#/details/3KPF44AC8LE156586/Simulcast",
-     "img": "m-LE156586.jpg",
-     "year": 2020,
-     "title": "Kia Forte GT",
-     "cr": "4.0",
-     "mmr": 10513,
-     "miles": 68950,
-     "color": "Vermelho",
-     "priceLabel": "Lance no Simulcast",
-     "price": null,
-     "titleStatus": "Presente",
-     "keys": "Sim",
-     "note": "Vendido AS IS. CR 4.0, 68 mil milhas. MMR $9.425 a $11.600. Manheim Palm Beach (FL).",
-     "deal": false,
-     "loc": "FL - Manheim Palm Beach"
+      "name": "Camaro",
+      "lots": []
     },
     {
-     "vin": "3KPF44AC8ME334353",
-     "vin8": "ME334353",
-     "url": "https://search.manheim.com/results#/details/3KPF44AC8ME334353/Simulcast",
-     "img": "m-ME334353.jpg",
-     "year": 2021,
-     "title": "Kia Forte GT",
-     "cr": "2.2",
-     "mmr": 5463,
-     "miles": 112704,
-     "color": "Azul",
-     "priceLabel": "Lance no Simulcast",
-     "price": null,
-     "titleStatus": "Presente",
-     "keys": "Sim",
-     "note": "Green Light, mas aviso de problema no ADAS. CR 2.2. MMR $4.500 a $6.425. Manheim Lakeland (FL).",
-     "deal": false,
-     "loc": "FL - Manheim Lakeland"
+      "name": "Mustang conversível",
+      "lots": []
     }
-   ]
-  },
-  {
-   "name": "Chrysler Pacifica",
-   "lots": []
-  },
-  {
-   "name": "Camaro",
-   "lots": []
-  },
-  {
-   "name": "Mustang conversível",
-   "lots": []
-  }
- ]
+  ]
 }
